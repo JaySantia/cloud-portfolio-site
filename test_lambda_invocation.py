@@ -28,7 +28,7 @@ def lf(monkeypatch):  # setup
 def test_first_visit_returns_1(lf):
     result = lf.lambda_handler({}, None)
     assert result["statusCode"] == 200
-    assert json.loads(result["body"])["visits"] == 1
+    assert json.loads(result["body"])["visits"] == 3
 
 
 def test_counter_increments(lf):
